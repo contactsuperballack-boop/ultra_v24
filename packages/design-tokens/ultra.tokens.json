@@ -1,0 +1,38 @@
+{
+  "brand": {
+    "navy": "#0B2A5A",
+    "blue": "#1055EA",
+    "gold": "#D2A03E",
+    "trust": "#2563EB",
+    "ink": "#000E27"
+  },
+  "light": {
+    "background": "#F6F6F7",
+    "foreground": "#0B1220",
+    "card": "#FFFFFF",
+    "muted": "#6B7280",
+    "border": "#E5E7EB",
+    "surfaceSoft": "#F1F5FB"
+  },
+  "dark": {
+    "background": "#000E27",
+    "foreground": "#F5F7FA",
+    "card": "#0B1B3A",
+    "muted": "#94A3C4",
+    "border": "#1E2F52",
+    "surfaceSoft": "#102344"
+  },
+  "shape": {
+    "cardRadiusPx": 16,
+    "controlRadiusPx": 12,
+    "containerMaxWidthPx": 1240
+  },
+  "webTypography": {
+    "body": "DM Sans",
+    "display": "Manrope"
+  },
+  "nativeTypography": {
+    "body": "Platform system sans-serif",
+    "display": "Platform system sans-serif"
+  }
+}

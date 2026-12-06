@@ -1,0 +1,11 @@
+{
+  "approvedBrandPhrases": [
+    {
+      "phrase": "Verified Property Marketplace",
+      "files": [
+        "apps/web/app/layout.tsx",
+        "apps/web/components/SiteFooter.tsx"
+      ]
+    }
+  ]
+}
