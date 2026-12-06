@@ -1,6 +1,7 @@
 import { PrismaClient, ListingType, ListingStatus, VerificationStatus, UserRole, ServiceCategory, OfferingPriceType } from "@prisma/client";
 import { checkPriceBand } from "../src/priceBand";
 import { assertSeedAllowed } from "../src/seedGuard";
+import "dotenv/config";
 
 // Demo identities and sample listings must never enter a production database.
 // This guard runs before PrismaClient is constructed or any DB connection opens.
